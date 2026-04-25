@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            height: 500px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .parent {
+            height: 400px;
+            width: 400px;
+            border: 1px solid black;
+            border-radius: 50%;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .child1 {
+            height: 20px;
+            width: 20px;
+            background-color: blue;
+            position: absolute;
+            left: 330px;
+            top: 50px;
+            border-radius: 50%;
+        }
+
+        .child2 {
+            height: 200px;
+            width: 200px;
+            background-color: yellow;
+            border-radius: 50%;
+
+        }
+
+        .chlid3 {
+            border: 1px solid black;
+            height: 450px;
+            width: 450px;
+            border-radius: 50%;
+
+
+        }
+
+        .flex-center {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .bigchild {
+            height: 25px;
+            width: 25px;
+            background-color: rgb(12, 12, 11);
+            position: absolute;
+            left: 350px;
+            top: 30px;
+            border-radius: 50%;
+
+        }
+
+        .parent1 {
+            border: 1px solid;
+            border-radius: 50%;
+            height: 500px;
+            width: 500px;
+
+        }
+
+        .earth {
+            height: 30px;
+            width: 30px;
+            background-color: aqua;
+            position: absolute;
+            left: 350px;
+            top: 15px;
+            border-radius: 50%;
+        }
+
+        .parent2 {
+            height: 550px;
+            width: 550px;
+            border: 1px solid;
+            border-radius: 50%;
+
+        }
+
+        .mars {
+            height: 40px;
+            width: 40px;
+            background-color: brown;
+            position: absolute;
+            left: 450px;
+            top: 13px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="parent2 flex-center">
+            <div class="mars">
+
+            </div>
+            <div class="parent1 flex-center">
+                <div class="earth">
+
+                </div>
+                <div class="chlid3 flex-center">
+                    <div class="bigchild">
+                    </div>
+                    <div class="parent">
+                        <div class="child1">
+
+                        </div>
+                        <div class="child2">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        console.log("Hello");
+        alert("hi");
+        document.write("hello");
+        confirm("bye");
+
+        
+
+    </script>
+</body>
+
+</html>

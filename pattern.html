@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+
+        for (let i = 0; i <= 5; i++) {
+            let x = "";
+            for (let j = 0; j <= i; j++) {
+                x += "*";
+            }
+            console.log(x);
+        }
+
+
+        //secound question
+        for (let i = 0; i <= 5; i++) {
+            let y = "";
+            for (let j = 0; j <= i; j++) {
+
+
+                if (j == i) {
+                    y += "1";
+
+                }
+                else {
+                    y += "0";
+                }
+
+            }
+            document.write(y);
+
+        }
+
+        //fourth question
+
+        for (let i = 0; i <= 5; i++) {
+            let z = "";
+            for (let j = 0; j <= i; j++) {
+
+
+                if (j == i) {
+                    z += "*";
+
+                }
+                else {
+                    z += "  ";
+                }
+
+            }
+            document.write(z);
+
+        }
+
+        //third question
+        for (let i = 1; i <= 5; i++) {
+            let a = "";
+            for (let j = 1; j <= i; j++) {
+
+
+
+                a += j + "";
+            }
+            document.write(a);
+        }
+        //or
+
+        let b = "";
+        for (let j = 1; j <= 5; j++) {
+
+
+
+            b += j + "";
+            document.write(b);
+
+        }
+
+
+
+    </script>
+</body>
+
+</html>

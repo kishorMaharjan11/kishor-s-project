@@ -1,0 +1,22 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+.clothes{
+   width: 200px; 
+   height: 200px;
+   padding: 20px;
+   margin-top: 10px;
+   background-color: azure;
+   border-radius: 20px;
+}
+.clothesProduct{
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+   justify-content: center;
+   border-radius: 10px;
+   background-color: antiquewhite;
+}
+

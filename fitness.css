@@ -1,0 +1,49 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(165, 165, 237);
+    display: flex;
+}
+
+.list{
+display: flex;
+list-style-type: none;
+gap: 50px;
+margin-top: 50px ;
+margin-left: 15px;
+font-size: 23px;
+font-family:Courier, monospace ;
+
+color:rgb(101, 34, 34);
+
+}
+
+#home:hover{
+    text-decoration: underline blue;
+    color: rgb(16, 16, 249);
+    cursor: pointer;
+}
+
+#about:hover{
+    text-decoration: underline blue;
+    color: rgb(16, 16, 249);
+    cursor: pointer;
+}
+
+#product:hover{
+    text-decoration: underline blue;
+    color: rgb(16, 16, 249);
+    cursor: pointer;
+}
+
+#contact:hover{
+    text-decoration: underline blue;
+    color: rgb(16, 16, 249);
+    cursor: pointer;
+}
+
+#vlog:hover{
+    text-decoration: underline blue;
+    color: rgb(16, 16, 249);
+    cursor: pointer;
+}
